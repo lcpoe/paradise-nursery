@@ -36,7 +36,7 @@ const plantsArray = [
         name: 'Boston Fern',
         price: 18,
         description: 'A lush fern with graceful green foliage.',
-        image: plantImage('Nephrolepis exaltata.jpg'),
+        image: plantImage('Helecho de Boston (Nephrolepis exaltata).jpg'),
       },
       {
         id: 5,
